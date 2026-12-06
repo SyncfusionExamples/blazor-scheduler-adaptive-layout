@@ -12,54 +12,48 @@ A quick-start project that helps you implement an adaptive layout in [Blazor Sch
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
 **Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
-* Open the project (`Adaptive_Layout_Scheduler.csproj`) file.
+* Open the project (Wasm/Server -> `Adaptive_Layout_Scheduler.csproj`) file.
 * Restore the NuGet packages.
 * Run the project.
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
-
-For server,
+* Ensure that you are in the repository root directory where the (Wasm/Server -> `Adaptive_Layout_Scheduler.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-scheduler-adaptive-layout
-cd Scheduler_Server
 dotnet restore
-dotnet run
 ```
 
-For WASM,
+* Run the application:
 
 ```bash
-cd blazor-scheduler-adaptive-layout
-cd Scheduler_Wasm
-dotnet restore
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-## Documentation Links
+## Documentation
 
 - **Blazor Introduction**: https://blazor.syncfusion.com/documentation/introduction
 - **Scheduler Component Guide**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
 - **Adaptive UI Documentation**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/resources#adaptive-ui-in-desktop
 
-## Online Examples
+## Online example
 
 View working examples of the adaptive scheduler implementation at: https://blazor.syncfusion.com/demos/scheduler/adaptive-grouping?theme=fluent2
 
-## Additional Resources
+## Additional resources
 
 For more information about implementing adaptive layouts and responsive design patterns in Syncfusion Blazor components, explore the comprehensive documentation and examples in the Syncfusion knowledge base.
